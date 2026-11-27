@@ -1,0 +1,6 @@
+{
+  "name": "ROHIT MOVIES",
+  "description": "ROHIT MOVIES — Cinema streaming and authorized download platform featuring Bollywood, Hollywood, South Indian, Hindi Dubbed, and Web Series collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
